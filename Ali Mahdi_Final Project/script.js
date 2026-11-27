@@ -36,7 +36,7 @@ if (salam) {
   } else if (jam < 18) {
     salam.innerText = "Selamat Sore!";
   } else {
-    salam.innerText = "Selamat Malam! ";
+    salam.innerText = "Selamat Malam Ganteng! ";
   }
 }
 
