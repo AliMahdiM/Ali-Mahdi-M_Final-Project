@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | Ali Mahdi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h2 class="logo">AliMahdi.</h2>
+
+    <button id="tombol-menu" class="tombol-menu">☰</button>
+
+    <nav>
+      <ul id="menu" class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profile.html">Profil</a></li>
+        <li><a href="kontak.html" class="aktif">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <button id="tombol-mode" class="tombol-mode">Mode Gelap</button>
+  </header>
+
+  <main>
+    <section class="bagian">
+      <h1>Hubungi Saya</h1>
+      <p>Isi form di bawah ini untuk mengirim pesan.</p>
+
+      <form id="form-kontak">
+        <fieldset>
+          <legend>Form Kontak</legend>
+
+          <label for="nama">Nama:</label>
+          <input type="text" id="nama" placeholder="Masukkan nama">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" placeholder="contoh@email.com">
+
+          <label for="topik">Topik:</label>
+          <select id="topik">
+            <option value="Pertanyaan">Pertanyaan</option>
+            <option value="Kerja sama">Kerja sama</option>
+            <option value="Saran">Saran</option>
+          </select>
+
+          <label for="pesan">Pesan:</label>
+          <textarea id="pesan" rows="5" placeholder="Tulis pesanmu..."></textarea>
+          <p class="hitung">Jumlah huruf: <span id="jumlah-huruf">0</span></p>
+
+          <button type="submit" class="tombol">Kirim</button>
+        </fieldset>
+      </form>
+
+      <p id="hasil-form" class="hasil"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ali Mahdi Muhtiar. Dibuat dengan HTML, CSS, dan JS.</p>
+    <p><a href="https://github.com/AliMahdiM" target="_blank">GitHub: AliMahdiM</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

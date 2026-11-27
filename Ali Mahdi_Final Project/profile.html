@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil | Ali Mahdi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h2 class="logo">AliMahdi.</h2>
+
+    <button id="tombol-menu" class="tombol-menu">☰</button>
+
+    <nav>
+      <ul id="menu" class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profile.html" class="aktif">Profil</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <button id="tombol-mode" class="tombol-mode">Mode Gelap</button>
+  </header>
+
+  <main>
+    <section class="bagian profil-atas">
+      <div class="foto">AM</div>
+      <div>
+        <h1>Ali Mahdi</h1>
+        <p>Mentee Study Club Web Basic - KSM Veterantech UPNVJ</p>
+      </div>
+    </section>
+
+    <!-- BIODATA (pakai table) -->
+    <section class="bagian">
+      <h2>Biodata</h2>
+      <table>
+        <caption>Data Diri</caption>
+        <thead>
+          <tr>
+            <th>Keterangan</th>
+            <th>Isi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nama</td>
+            <td>Ali Mahdi Muhtiar</td>
+          </tr>
+          <tr>
+            <td>Kampus</td>
+            <td>UPN Veteran Jakarta</td>
+          </tr>
+          <tr>
+            <td>Jurusan</td>
+            <td>Sistem Informasi</td>
+          </tr>
+          <tr>
+            <td>GitHub</td>
+            <td><a href="https://github.com/AliMahdiM" target="_blank">github.com/AliMahdiM</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- TENTANG SAYA (pakai description list) -->
+    <section class="bagian">
+      <h2>Tentang Saya</h2>
+      <dl>
+        <dt>Hobi</dt>
+        <dd>Membaca buku, ngoding, dan belajar hal baru.</dd>
+        <dt>Cita-cita</dt>
+        <dd>Menjadi Front End Developer.</dd>
+      </dl>
+    </section>
+
+    <!-- PERJALANAN BELAJAR (pakai ordered list) -->
+    <section class="bagian">
+      <h2>Perjalanan Belajar</h2>
+      <ol>
+        <li>Pertemuan 1-2: HTML dasar, semantic, table, dan form</li>
+        <li>Pertemuan 3-4: CSS, box model, position, flexbox, dan grid</li>
+        <li>Pertemuan 5-6: Dasar JavaScript</li>
+        <li>Pertemuan 7: DOM, function, web responsif, dan Bootstrap</li>
+        <li>Pertemuan 8: Git dan GitHub</li>
+      </ol>
+    </section>
+
+    <!-- TOMBOL INTERAKTIF -->
+    <section class="bagian">
+      <h2>Fakta Singkat</h2>
+      <button id="tombol-fakta" class="tombol">Klik Disini</button>
+      <p id="teks-fakta" class="fakta">Klik tombol di atas ya!</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ali Mahdi Muhtiar. Dibuat dengan HTML, CSS, dan JS.</p>
+    <p><a href="https://github.com/AliMahdiM" target="_blank">GitHub: AliMahdiM</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

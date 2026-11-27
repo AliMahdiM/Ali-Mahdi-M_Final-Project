@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | Ali Mahdi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER + NAVIGASI -->
+  <header class="header">
+    <h2 class="logo">AliMahdi.</h2>
+
+    <button id="tombol-menu" class="tombol-menu">☰</button>
+
+    <nav>
+      <ul id="menu" class="menu">
+        <li><a href="index.html" class="aktif">Beranda</a></li>
+        <li><a href="profile.html">Profil</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <button id="tombol-mode" class="tombol-mode">Mode Gelap</button>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="hero">
+      <p id="salam">Halo!</p>
+      <h1>Saya Ali Mahdi</h1>
+      <p>Mahasiswa yang sedang belajar Front End Web Development di Study Club Veterantech UPNVJ.</p>
+      <a href="profile.html" class="tombol">Lihat Profil Saya</a>
+    </section>
+
+    <!-- SECTION 2: SKILL (diisi oleh JavaScript pakai looping) -->
+    <section class="bagian">
+      <h2>Yang Sedang Saya Pelajari</h2>
+      <div id="daftar-skill" class="grid">
+        <!-- kartu skill dibuat otomatis di script.js -->
+      </div>
+    </section>
+
+    <!-- SECTION 3: TENTANG WEBSITE -->
+    <section class="bagian">
+      <h2>Tentang Website Ini</h2>
+      <article class="kartu">
+        <h3>Final Project Study Club Web Basic</h3>
+        <p>Website ini dibuat dengan HTML, CSS, dan JavaScript murni (tanpa framework) sebagai tugas akhir Study Club Web Basic.</p>
+        <button id="tombol-suka" class="tombol">Suka</button>
+        <span id="jumlah-suka">0</span> orang menyukai ini
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ali Mahdi Muhtiar. Dibuat dengan HTML, CSS, dan JS.</p>
+    <p><a href="https://github.com/AliMahdiM" target="_blank">GitHub: AliMahdiM</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
